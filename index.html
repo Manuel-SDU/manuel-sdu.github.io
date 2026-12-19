@@ -36,11 +36,15 @@ section,footer{border-top:1px solid var(--line)}section{align-items:start}h2{fon
 <script>
 const $=s=>document.querySelector(s);
 for(const [id,tech,title,cn,en,desc] of [
+["world-explorer","CS61B · PROJ 5 · JAVA","World explorer","随机世界探索","Our team built a tile world from a seed. Click a destination to walk there, explore with limited visibility, then save and resume.","团队开发的随机世界探索游戏。用种子生成地图，点击目的地自动寻路，在有限视野下探索并保存进度。"],
 ['rookiedb-database-systems','CS186 · JAVA / SQL','RookieDB','RookieDB 数据库','Follow a query from a B+ tree lookup through joins and query planning, then consider what changes when transactions overlap.','从 B+ 树索引、连接算法到查询计划，追踪查询的执行过程，并研究并发事务带来的问题。'],
-['percolation-simulation','CS61B · JAVA','Percolation','渗流模拟','Model connectivity with union–find and estimate how many sites must open before a grid percolates. Try the browser version above.','用并查集追踪连通性，通过多次模拟估计渗流阈值。页首是这个问题的交互演示。'],
-['ngram-word-frequency-explorer','CS61B · JAVA','NGram explorer','词频探索器','Turn historical word counts into time series, then compare relative frequencies across a chosen range of years.','把历史词频数据整理成时间序列，在指定年份区间内比较不同词语的相对频率。'],
+['percolation-simulation','CS61B · PROJ 3 · JAVA','Percolation','渗流模拟','Model connectivity with union–find and estimate how many sites must open before a grid percolates. Try the browser version above.','用并查集追踪连通性，通过多次模拟估计渗流阈值。页首是这个问题的交互演示。'],
+["wordnet-search","CS61B · PROJ 4C/4D · JAVA","WordNet search","WordNet 语义检索","Find more specific terms shared by several words, then rank them by usage over a chosen period.","查询多个词共有的下位词，再按指定年代的使用频次排序。"],
+['ngram-word-frequency-explorer','CS61B · PROJ 4A · JAVA','NGram explorer','词频探索器','Turn historical word counts into time series, then compare relative frequencies across a chosen range of years.','把历史词频数据整理成时间序列，在指定年份区间内比较不同词语的相对频率。'],
 ['computer-architecture','CS61C · C / RISC-V','Computer architecture','计算机体系结构','Explore how C programs map to RISC-V instructions and how digital logic implements a processor.','从 C 程序到 RISC-V 指令，探索如何用数字逻辑实现处理器。'],
-['deque-implementations','CS61B · JAVA','One deque, two designs','双端队列的两种实现','Compare linked nodes and arrays behind the same interface, testing boundary cases at both ends.','在相同接口下比较链表与数组实现，测试队列两端的边界情况。']
+["particle-simulator","CS61B · PROJ 0 · JAVA","Particle simulator","粒子模拟","Watch sand fall, water flow, plants grow and fire spread as particles react to neighboring cells.","用相邻格子的状态决定沙粒下落、水流、植物生长和火焰蔓延。"],
+["map-benchmarks","CS61B · HW 05/07 · JAVA","Map benchmarks","映射结构性能实验","I implemented a binary search tree map and a hash map, then timed operations on both.","实现二叉搜索树映射与哈希映射，并分别进行性能测试。"],
+['deque-implementations','CS61B · PROJ 1/2 · JAVA','One deque, two designs','双端队列的两种实现','Compare linked nodes and arrays behind the same interface, testing boundary cases at both ends.','在相同接口下比较链表与数组实现，测试队列两端的边界情况。']
 ]) $('#list').insertAdjacentHTML('beforeend','<a class="item" href="https://github.com/Manuel-SDU/coursework-portfolio#'+id+'"><div><small>'+tech+'</small><h3 data-z="'+cn+'">'+title+'</h3></div><p data-z="'+desc+'">'+en+'</p><b>↗</b></a>');
 let zh=false,seed=76;
 const ctx=$('canvas').getContext('2d'),n=1344,order=Array.from({length:n},(_,i)=>i);
